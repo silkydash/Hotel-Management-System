@@ -12,7 +12,7 @@ It uses while(true) loop and switch case for menu-driven operations.
 - Fetch room number using reservation ID
 
 ## Database
-Database Name: hotel_db  
+Database Name: project 
 Table Name: hotel  
 
 Fields:
